@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Data Analyst</title>
+  <link rel="stylesheet" href="preview_static.css">
+</head>
+
+<body>
+  <aside class="sidebar">
+    <div class="profile">
+      <div class="profile-img-container">
+        <img src="IMG-20250208-WA0019.jpg" alt="George Gichure" />
+      </div>
+      <h2>George Gichure</h2>
+      <p class="sub">Business Analyst | Data Scientist</p>
+    </div>
+    <nav class="nav">
+      <button data-target="home">Home</button>
+      <button data-target="about">About</button>
+      <button data-target="experience">Experience</button>
+      <button data-target="skills">Skills</button>
+      <button data-target="projects">Projects</button>
+      <button data-target="education">Education</button>
+      <button data-target="contact">Contact</button>
+    </nav>
+    <div class="socials">
+      <a href="https://linkedin.com/in/george-gichure-5b386a164" target="_blank">LinkedIn</a>
+      <a href="mailto:georgegichure007@gmail.com">Email</a>
+      <a href="https://github.com" target="_blank">GitHub</a>
+    </div>
+  </aside>
+
+  <main class="content">
+    <section id="home" class="panel hero">
+      <div class="hero-inner">
+        <div>
+          <h1>George Gichure</h1>
+          <p class="role">I am a <span id="roleTitle">Business Analyst</span></p>
+          <p class="desc">Transforming complex data into actionable business insights.</p>
+          <div class="cta">
+            <a href="#contact" class="btn primary">Get In Touch</a>
+            <a href="#projects" class="btn">View Projects</a>
+          </div>
+        </div>
+        <div class="hero-image">
+          <img src="https://via.placeholder.com/400x400/6366f1/ffffff?text=George" alt="Profile" />
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="panel">
+      <h2>About Me</h2>
+      <p>Analytical and results-driven with a proven track record in data analytics, machine learning, and predictive
+        modeling. Excel at interpreting complex datasets to drive strategy and achieve organizational goals. Skilled at
+        deploying data-driven solutions to drive efficiency, accuracy, and actionable insights. Seeking to leverage
+        expertise in a Data Analyst role to contribute to data-informed social development initiatives.</p>
+    </section>
+
+    <section id="experience" class="panel">
+      <h2>Professional Experience</h2>
+      <div class="card">
+        <h4>Senior BI Developer — Sybyl</h4>
+        <p class="date-loc">Jan 2022 – Present — Nairobi Municipality, Kenya</p>
+        <ul>
+          <li><strong>Team Leadership:</strong> Managed key data accounts and led operational teams, ensuring high
+            client satisfaction and project delivery.</li>
+          <li><strong>Client Interaction:</strong> Acted as the primary technical point of contact for major clients,
+            translating business requirements into technical specs.</li>
+          <li>Developed and implemented automated ETL workflows, resulting in a 100% increase in reporting efficiency.
+          </li>
+          <li>Designed and deployed interactive dashboards and reports, leading to a 10% increase in data-driven
+            decision-making.</li>
+          <li>Orchestrated data repository optimizations, significantly enhancing data integrity and accessibility.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h4>Business Analyst — Career Connection Limited</h4>
+        <p class="date-loc">Jan 2024 – May 2025 — Nairobi, Kenya</p>
+        <ul>
+          <li>Conducted in-depth data analysis identifying market trends and business opportunities, driving strategic
+            decision-making.</li>
+          <li>Developed interactive dashboards and reports using Qlik and Advanced Excel to provide real-time business
+            intelligence.</li>
+          <li>Automated data pipelines and reporting workflows, reducing manual effort by 5 hours per week.</li>
+          <li>Designed and implemented ETL processes to integrate multiple data sources into a centralized system for
+            better data integrity.</li>
+          <li>Partnered with stakeholders to understand business needs and recommend data-driven solutions.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h4>Information Systems Intern — Nairobi Hospital</h4>
+        <p class="date-loc">2021</p>
+        <ul>
+          <li>Provided technical support to hospital staff, resolving hardware and software issues to minimize downtime.
+          </li>
+          <li>Assisted in the maintenance of hospital information systems, ensuring data accuracy and system
+            reliability.</li>
+          <li>Supported the IT team in network troubleshooting and system upgrades.</li>
+          <li>Participated in data entry and record management tasks, ensuring compliance with hospital data policies.
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="skills" class="panel">
+      <h2>Skills & Expertise</h2>
+      <div class="chips">
+        <span>Python (Pandas, Numpy, Scikit-Learn)</span>
+        <span>SQL & PostgreSQL</span>
+        <span>Power BI</span>
+        <span>Tableau</span>
+        <span>Qlik</span>
+        <span>Advanced Excel</span>
+        <span>Data Mining</span>
+        <span>ETL</span>
+        <span>Machine Learning</span>
+        <span>Data Storytelling</span>
+        <span>Project Management</span>
+      </div>
+    </section>
+
+    <section id="projects" class="panel">
+      <h2>Commercial Projects</h2>
+      <p style="margin-bottom: 1rem;"><strong>Role:</strong> Business Intelligence Deployment and Implementation</p>
+      <p style="margin-bottom: 2rem;"><strong>Clients:</strong> Exim Bank, Kenya Builders, Furniture Palace, Bank of
+        Tanzania, KWFT, Rubis, Post Bank Tanzania, Ukulima Sacco, GA Insurance.</p>
+
+      <div class="filter-bar">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="powerbi">Power BI</button>
+        <button class="filter-btn" data-filter="ml">Machine Learning</button>
+        <button class="filter-btn" data-filter="tableau">Tableau</button>
+        <button class="filter-btn" data-filter="qlik">Qlik</button>
+        <button class="filter-btn" data-filter="sql">SQL & ETL</button>
+      </div>
+
+      <div class="grid" id="projectsGrid">
+        <div class="project featured" data-category="powerbi">
+          <div class="badge">Featured</div>
+          <h4>Banking Analytics Dashboard</h4>
+          <p class="tech">Power BI</p>
+          <p>Real-time transaction monitoring for East African banks. Implemented RLS and complex DAX measures.</p>
+          <a href="#" class="project-link">View on GitHub</a>
+        </div>
+        <div class="project" data-category="ml">
+          <h4>Customer Churn Prediction</h4>
+          <p class="tech">Machine Learning (Python)</p>
+          <p>Predictive model using Scikit-Learn to identify at-risk customers with 85% accuracy.</p>
+        </div>
+        <div class="project" data-category="qlik">
+          <h4>BI Tool Implementation</h4>
+          <p class="tech">Qlik Sense</p>
+          <p>Led end-to-end implementation of Qlik, integrating with SAP, Oracle, Odoo, and T24.</p>
+        </div>
+        <div class="project" data-category="sql">
+          <h4>Data Mining & Analysis</h4>
+          <p class="tech">SQL (Oracle)</p>
+          <p>Conducted extensive data mining using Oracle, increasing operational efficiency by 20%.</p>
+        </div>
+        <div class="project" data-category="sql">
+          <h4>Optimized Data Retrieval</h4>
+          <p class="tech">SQL</p>
+          <p>Created database views reducing retrieval time by 40% with 100% data accuracy.</p>
+        </div>
+        <div class="project" data-category="tableau">
+          <h4>Financial Performance Tracker</h4>
+          <p class="tech">Tableau</p>
+          <p>Investment portfolio analytics with interactive storytelling features.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="education" class="panel">
+      <h2>Education</h2>
+      <div class="card">
+        <h4>Bachelor Of Science (Computer Science)</h4>
+        <p>Maseno University — Graduated with Second Class (Upper Division)</p>
+      </div>
+      <h3 style="margin-top: 1.5rem;">Certifications</h3>
+      <ul style="margin-top: 0.5rem; padding-left: 1.2rem;">
+        <li>Microsoft Certified: Power BI Data Analyst Associate</li>
+        <li>IBM: Data Analysis & Visualization with Python</li>
+        <li>IBM: Big Data & Spark Fundamentals</li>
+      </ul>
+    </section>
+
+    <section id="contact" class="panel">
+      <h2>Contact</h2>
+      <p>Email: <a href="mailto:georgegichure007@gmail.com">georgegichure007@gmail.com</a></p>
+      <p>Phone: 0718089143</p>
+    </section>
+
+    <footer class="foot">&copy; 2025 George Gichure</footer>
+  </main>
+
+  <script>
+    // Filter logic
+    const filterBtns = document.querySelectorAll('.filter-btn');
+    const projects = document.querySelectorAll('.project');
+
+    filterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        // Active state
+        filterBtns.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+
+        const filter = btn.getAttribute('data-filter');
+
+        projects.forEach(project => {
+          if (filter === 'all' || project.getAttribute('data-category') === filter) {
+            project.style.display = 'block';
+          } else {
+            project.style.display = 'none';
+          }
+        });
+      });
+    });
+
+    // role rotation
+    const roles = [
+      'Business Analyst',
+      'Data Scientist',
+      'BI Developer',
+      'Data Engineer'
+    ];
+    let ri = 0;
+    const roleEl = document.getElementById('roleTitle');
+    setInterval(() => {
+      ri = (ri + 1) % roles.length;
+      if (roleEl) roleEl.textContent = roles[ri];
+    }, 4000);
+
+    // nav smooth scroll
+    document.querySelectorAll('.nav button').forEach(btn => {
+      btn.addEventListener('click', (e) => {
+        const target = btn.getAttribute('data-target');
+        const el = document.getElementById(target);
+        if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
+    });
+  </script>
+</body>
+
+</html>
